@@ -72,7 +72,6 @@ DJANGO_APPS = [
     "django.forms",
 ]
 THIRD_PARTY_APPS = [
-    "django_filters",
     "crispy_forms",
     "crispy_bootstrap5",
     "allauth",
@@ -361,3 +360,5 @@ SPECTACULAR_SETTINGS = {
 # ------------------------------------------------------------------------------
 CORS_ALLOW_ALL_ORIGINS = True
 CSRF_TRUSTED_ORIGINS = env.list('CSRF_TRUSTED_ORIGINS', default=["http://localhost:8000"])
+
+DJANGO_FILTERS_TEMPLATE = "/rest_framework/form.html"

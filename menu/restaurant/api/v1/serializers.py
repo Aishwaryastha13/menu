@@ -4,7 +4,7 @@ from menu.restaurant.models import Menu, Category, Order
 class MenuSerializer(serializers.ModelSerializer):
     class Meta:
         model = Menu
-        fields = ['id', 'user', 'name', 'address', 'phone']
+        fields = ['id', 'name', 'description', 'price']
         read_only_fields = ['id', 'slug']
 
 
